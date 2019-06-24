@@ -3,7 +3,7 @@
 
 **Description**
 
-You are trying to colonise planet Jamiro, but the alien race Jamirons have a solid defense and won't let you in easily. 
+You are trying to colonise planet Jamiro, but the alien race Jamirons have a solid defense and won't let you in easily. When you start the game, enter your name and amount of lives. After pressing start, you will be able to control the main alien whose goal is to dodge and shoot as many aliens as he can. Try to score as many points as you can to get on the highscore board before you die. 
 
 **Layout**
 ![Imgur](https://i.imgur.com/D8XWJL2.png)
