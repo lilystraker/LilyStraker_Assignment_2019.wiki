@@ -49,6 +49,28 @@ You are trying to colonise planet Jamiro, but the alien race Jamirons have a sol
 **Processing**
 
 **Variables**
+**Global**
+frmPlanetJamiro
+int
+* score1
+* score2
+* lives1
+* lives2
+* enemySpeed = random
+* bulletSpeed = random
+* bulletSpeed2 = random
+bool
+* left
+* right
+* up
+* down
+string
+* move
+
+**Local**
+
+
+
 
 **Pseudocode**
 
