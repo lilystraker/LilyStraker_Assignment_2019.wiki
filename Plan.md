@@ -2,6 +2,7 @@
 # **Plan**
 
 **Description**
+
 You are trying to colonise planet Jamiro, but the alien race Jamirons have a solid defense and won't let you in easily. 
 
 **Layout**
