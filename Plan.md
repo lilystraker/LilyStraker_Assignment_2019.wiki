@@ -10,7 +10,7 @@ As player1, you use the mouse to move your alien and the left click button to sh
 
 [comment]: <> (Add this description to the read me file)
 
-**Layout**
+## **Layout**
 ![Imgur](https://i.imgur.com/D8XWJL2.png)
 
 1. label
@@ -49,17 +49,17 @@ As player1, you use the mouse to move your alien and the left click button to sh
 1. tmrBulletUse2
 1. tmrBulletRecharge2
 
-**Inputs/Outputs**
+## **Inputs/Outputs**
 
-**Processing**
+## **Processing**
 
-**Variables**
+## **Variables**
 
 **Global**
 
-frmPlanetJamiro.cs
+**frmPlanetJamiro.cs**
 
-int
+_int_
 * score1
 * score2
 * lives1
@@ -68,48 +68,49 @@ int
 * bulletSpeed = random
 * bulletSpeed2 = random
 
-bool
+_bool_
 * left
 * right
 * up
 * down
 
-string
+_string_
 * move
 
-Alien1.cs
+**Alien1.cs**
 
 **Local**
 
-private int
+_private int_
 * x
 * y
 * width
 * height
 
-private Image
+_private Image_
 * alien1
 
-private Rectangle
+_private Rectangle_
 * alien1Rec
 
-Alien2.cs
+**Alien2.cs**
 
 **Local**
+_private int_
 * x
 * y
 * width
 * height
 
-private Image
+_private Image_
 * alien2
 
-private Rectangle
+_private Rectangle_
 * alien2Rec
 
-Enemy.cs
+**Enemy.cs**
 **Local**
 
 
-**Pseudocode**
+##**Pseudocode**
 
