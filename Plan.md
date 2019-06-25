@@ -106,9 +106,20 @@ _private Rectangle_
 * alien2Rec  
 
 **Enemy.cs**
-
-**Local**
-
+ 
+**Local**  
+_private int_
+* x 
+* y = spacing
+* width
+* height  
+_private Image_
+* enemy  
+_private Rectangle_
+* enemyRec
+_private int_
+* score1
+* score2
 
 ## **Pseudocode**
 
