@@ -65,7 +65,7 @@ _int_
 * lives2
 * enemySpeed = random
 * bulletSpeed = random
-* bulletSpeed2 = random</br>
+* bulletSpeed2 = random  
 _bool_
 * left
 * right
