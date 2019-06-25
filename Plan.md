@@ -74,8 +74,7 @@ _bool_
 _string_
 * move  
 
-**Alien1.cs**
-
+**Alien1.cs**  
 **Local**  
 _private int_
 * x
@@ -87,21 +86,17 @@ _private Image_
 _private Rectangle_
 * alien1Rec  
 
-**Alien2.cs**
-
-**Local**
-
+**Alien2.cs**  
+**Local**  
 _private int_
 * x
 * y
 * width
-* height
-
+* height  
 _private Image_
-* alien2
-
+* alien2  
 _private Rectangle_
-* alien2Rec
+* alien2Rec  
 
 **Enemy.cs**
 
