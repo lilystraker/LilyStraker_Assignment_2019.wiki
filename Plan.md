@@ -124,19 +124,21 @@ _private int_
 * score1
 * score2
 
-**Bullet.cs**  
+
+
+**Bullet2.cs**  
 **Local**  
 _private int_
-* x = alien1Rec.X
-* y = alien1Rec.Y + 15
+* x = alien2Rec.X
+* y = alien2Rec.Y + 15
 * width
 * height
 
 _private image_
-* bullet1
+* bullet2
 
 _private Rectangle_
-* bullet1Rec
+* bullet2Rec
 
 ## **Pseudocode**
 
