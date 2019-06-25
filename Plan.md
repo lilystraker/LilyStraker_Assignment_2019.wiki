@@ -96,6 +96,7 @@ _private Rectangle_
 **Alien2.cs**
 
 **Local**
+
 _private int_
 * x
 * y
@@ -109,8 +110,9 @@ _private Rectangle_
 * alien2Rec
 
 **Enemy.cs**
+
 **Local**
 
 
-##**Pseudocode**
+## **Pseudocode**
 
