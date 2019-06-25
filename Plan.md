@@ -58,39 +58,34 @@ As player1, you use the mouse to move your alien and the left click button to sh
 **Global**
 
 **frmPlanetJamiro.cs**  
-_int_
+_int_  
 * score1
 * score2
 * lives1
 * lives2
 * enemySpeed = random
 * bulletSpeed = random
-* bulletSpeed2 = random
-
+* bulletSpeed2 = random  
 _bool_
 * left
 * right
 * up
-* down
-
+* down  
 _string_
-* move
+* move  
 
 **Alien1.cs**
 
-**Local**
-
+**Local**  
 _private int_
 * x
 * y
 * width
-* height
-
+* height  
 _private Image_
-* alien1
-
+* alien1  
 _private Rectangle_
-* alien1Rec
+* alien1Rec  
 
 **Alien2.cs**
 
