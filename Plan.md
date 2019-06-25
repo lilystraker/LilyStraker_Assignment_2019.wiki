@@ -7,6 +7,8 @@ You are trying to colonise planet Jamiro, but the alien race Jamirons have a sol
 
 As player1, you use the mouse to move your alien and the left click button to shoot. Player2 will use the WASD keys on the keyboard to move and space key to shoot. 
 
+[comment]: <> (Add this description to the read me file)
+
 **Layout**
 ![Imgur](https://i.imgur.com/D8XWJL2.png)
 
