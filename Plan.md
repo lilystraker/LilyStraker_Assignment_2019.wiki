@@ -65,12 +65,14 @@ _int_
 * lives2
 * enemySpeed = random
 * bulletSpeed = random
-* bulletSpeed2 = random  
+* bulletSpeed2 = random
+
 _bool_
 * left
 * right
 * up
-* down  
+* down
+
 _string_
 * move  
 
@@ -80,9 +82,11 @@ _private int_
 * x
 * y
 * width
-* height  
+* height
+
 _private Image_
-* alien1  
+* alien1
+
 _private Rectangle_
 * alien1Rec  
 
@@ -92,9 +96,11 @@ _private int_
 * x
 * y
 * width
-* height  
+* height
+
 _private Image_
-* alien2  
+* alien2
+
 _private Rectangle_
 * alien2Rec  
 
