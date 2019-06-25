@@ -140,5 +140,5 @@ _private image_
 _private Rectangle_
 * bullet2Rec
 
-## **Pseudocode**
-
+## **Pseudocode**  
+PROGRAM PlanetJamiro
