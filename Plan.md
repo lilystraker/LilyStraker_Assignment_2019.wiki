@@ -102,6 +102,7 @@ Alien2.cs
 
 private Image
 * alien2
+
 private Rectangle
 * alien2Rec
 
