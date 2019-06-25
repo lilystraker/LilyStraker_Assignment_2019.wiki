@@ -112,11 +112,14 @@ _private int_
 * x 
 * y = spacing
 * width
-* height  
+* height
+
 _private Image_
-* enemy  
+* enemy
+
 _private Rectangle_
 * enemyRec
+
 _private int_
 * score1
 * score2
