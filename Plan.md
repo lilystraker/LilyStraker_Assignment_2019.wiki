@@ -57,8 +57,7 @@ As player1, you use the mouse to move your alien and the left click button to sh
 
 **Global**
 
-**frmPlanetJamiro.cs**
-
+**frmPlanetJamiro.cs**  
 _int_
 * score1
 * score2
