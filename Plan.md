@@ -113,9 +113,6 @@ _private Rectangle_
 
 **Local**
 
-hello
-
-it's lily
 
 ## **Pseudocode**
 
