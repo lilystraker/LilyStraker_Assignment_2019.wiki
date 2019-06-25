@@ -77,26 +77,32 @@ string
 * move
 
 Alien1.cs
+
 **Local**
+
 private int
 * x
 * y
 * width
 * height
-public Image
+
+private Image
 * alien1
-public Rectangle
+
+private Rectangle
 * alien1Rec
 
 Alien2.cs
+
 **Local**
 * x
 * y
 * width
 * height
-public Image
+
+private Image
 * alien2
-public Rectangle
+private Rectangle
 * alien2Rec
 
 Enemy.cs
