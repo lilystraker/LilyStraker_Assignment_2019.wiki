@@ -1,1 +1,3 @@
-Welcome to the LilyStraker_Assignment_2019 wiki!
+All of the following pages make up my plan, including the project page. You can view different versions of my games by looking at the different branches. Because I did part of the plan before I had knew what I the context of my game would be, some of the variables will be called different things, like:
+
+
